@@ -42,6 +42,6 @@ h2 {
 }
 
 :not(.index) .btn-success:hover {
-  cursor: default;
+  cursor: pointer;
   background-color: #5cb85c;
 }
